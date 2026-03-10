@@ -1,0 +1,24 @@
+# ninja log v6
+3	32	1773137184739151384	CMakeFiles/CLION-ITEC.dir/startup_stm32f411xe.s.obj	3eea75afc4c7358c
+2	73	1773137184738652755	CMakeFiles/CLION-ITEC.dir/Core/Src/sysmem.c.obj	3ecf6121208e71da
+2	111	1773137184738908777	CMakeFiles/CLION-ITEC.dir/Core/Src/syscalls.c.obj	47bf19360de56fe5
+2	235	1773137184737285168	CMakeFiles/CLION-ITEC.dir/Core/Src/stm32f4xx_it.c.obj	4fd35722ab4e911b
+6	242	1773137184742755305	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj	bfd3e0920714e8c7
+2	268	1773137184738375993	CMakeFiles/CLION-ITEC.dir/Core/Src/stm32f4xx_hal_msp.c.obj	4e9c75db53add1de
+4	284	1773137184740367736	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj	53a360679f8a1ec2
+8	293	1773137184743285194	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj	ffc815b97051a618
+1	303	1773137184736285163	CMakeFiles/CLION-ITEC.dir/Core/Src/main.c.obj	e8972f8ca761f26e
+3	303	1773137184739589450	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj	a5c115e6650e8476
+5	324	1773137184741725284	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj	151d63990cdff863
+4	329	1773137184740105362	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj	c15f9cf8a0ecb64d
+12	329	1773137184747285211	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj	87aeebe361940ec2
+5	331	1773137184740633497	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj	f3abf0709f9bf557
+73	335	1773137184809055968	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj	df112ba63e78934b
+32	341	1773137184768759967	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj	4067b3d7eaaebc4e
+112	399	1773137184847510659	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj	1b34dc9781bd7a82
+235	429	1773137184970286178	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj	fde1245bc853f47b
+242	441	1773137184977286209	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj	a4cf391ba276e059
+268	441	1773137185003286321	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj	a671859186550839
+441	493	1773137185176287071	CLION-ITEC.elf	e5e67fd98ffc06d
+2	89	1773137219196433557	CMakeFiles/CLION-ITEC.dir/Core/Src/main.c.obj	e8972f8ca761f26e
+89	122	1773137219283433929	CLION-ITEC.elf	e5e67fd98ffc06d

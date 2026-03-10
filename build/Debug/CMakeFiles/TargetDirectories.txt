@@ -1,0 +1,6 @@
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/CMakeFiles/CLION-ITEC.dir
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/CMakeFiles/edit_cache.dir
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/CMakeFiles/rebuild_cache.dir
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/home/rares/Dev/stm/CLION-ITEC/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
