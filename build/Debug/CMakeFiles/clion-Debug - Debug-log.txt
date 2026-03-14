@@ -1,23 +1,9 @@
 /opt/clion-2025.1/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug --preset Debug -S /home/rares/Dev/stm/CLION-ITEC -B /home/rares/Dev/stm/CLION-ITEC/build/Debug
-Preset CMake variables:
+Build type: DebugPreset CMake variables:
 
   CMAKE_TOOLCHAIN_FILE:FILEPATH="/home/rares/Dev/stm/CLION-ITEC/cmake/gcc-arm-none-eabi.cmake"
 
--- The C compiler identification is GNU 14.3.1
--- The CXX compiler identification is GNU 14.3.1
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /opt/st/stm32cubeclt_1.21.0_2/GNU-tools-for-STM32/bin/arm-none-eabi-gcc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /opt/st/stm32cubeclt_1.21.0_2/GNU-tools-for-STM32/bin/arm-none-eabi-g++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-Build type: Debug
--- The ASM compiler identification is GNU
--- Found assembler: /opt/st/stm32cubeclt_1.21.0_2/GNU-tools-for-STM32/bin/arm-none-eabi-gcc
--- Configuring done (0.5s)
+
+-- Configuring done (0.0s)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/rares/Dev/stm/CLION-ITEC/build/Debug
