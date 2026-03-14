@@ -95,7 +95,9 @@ int main(void)
   while (1)
   {
     HAL_Delay(500);
+
     HAL_GPIO_TogglePin(GPIOD, GPIO_PIN_12);
+
     HAL_Delay(500);
     /* USER CODE END WHILE */
 
